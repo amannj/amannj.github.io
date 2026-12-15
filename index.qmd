@@ -39,7 +39,7 @@ Juergen has collaborated with the European Central Bank, the World Bank, and the
 
 - {{< fa globe >}} [Subnational Global Value Chains ↗](https://www.oecd.org/en/about/projects/integration-of-regions-in-global-value-chains.html)
   [New indicators and analysis of how regions plug into global value chains.]{.ws-desc}
-  [[{{< fa book >}} Papers on Research ↗](/research.qmd#policy)]{.ws-links}
+  [[{{< fa book >}} Publications on Research ↗](/research.qmd#policy)]{.ws-links}
 - {{< fa scale-balanced >}} [Subnational Purchasing Power Parities ↗](https://www.oecd.org/en/about/projects/towards-a-better-measuring-of-subnational-consumer-prices-and-purchasing-parity.html)
   [Proxies of regional purchasing power parities, capturing cost-of-living gaps.]{.ws-desc}
   [[{{< fa brands r-project >}} OECDsppps package ↗](https://amannj.github.io/OECDsppps/index.html)]{.ws-links}
@@ -52,11 +52,12 @@ Juergen has collaborated with the European Central Bank, the World Bank, and the
 ## Interests
 
 - {{< fa chart-line >}} Applied Econometrics
-- {{< fa leaf >}} Environmental Economics
-- {{< fa industry >}} Industrial Development
+- {{< fa map-location-dot >}} Regional Economics & Global Value Chains
 - {{< fa table-cells >}} Input-Output Analysis
-- {{< fa tag >}} Price Setting
-- {{< fa arrows-rotate >}} Structural Change
+- {{< fa building >}} Firm Growth & Scale-Ups
+- {{< fa tag >}} Prices & Purchasing Power Parities
+- {{< fa industry >}} Industrial Development & Structural Change
+- {{< fa leaf >}} Environmental Economics
 :::
 
 ::: {.column width="10%"}

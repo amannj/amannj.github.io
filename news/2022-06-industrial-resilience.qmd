@@ -1,6 +1,7 @@
 ---
 title: "A Firm-Level Perspective on Industrial Resilience in a Crisis"
 date: 2022-06-01
+aliases: ["/post/industrial-resiliance/"]
 categories: [Blog]
 description: "The significance of industrial capabilities for robustness to the pandemic crisis."
 ---

@@ -13,4 +13,6 @@ listing:
   fields: [date, title, description, categories]
   feed: true
 include-after-body: files/includes/_news-filter.html
+# Old Hugo-site address, kept as a redirect so existing links still land here.
+aliases: ["/post/"]
 ---

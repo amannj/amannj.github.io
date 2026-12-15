@@ -1,6 +1,7 @@
 ---
 title: "How to Schedule Python Scripts to Automate Tasks Using Windows Scheduler on Windows 10 & 11"
 date: 2020-12-16
+aliases: ["/post/windows-scheduler/"]
 categories: [Blog]
 description: "Working with Windows Scheduler on Windows 10 & 11."
 ---

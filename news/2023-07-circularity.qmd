@@ -1,6 +1,7 @@
 ---
 title: "The Socioeconomic Impact of Circularity in Developing Countries"
 date: 2023-07-16
+aliases: ["/post/impact-circularity/"]
 categories: [Working paper]
 description: "A novel tool using firm-level data to assess the economic, social, and environmental impact of circularity."
 ---

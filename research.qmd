@@ -3,6 +3,29 @@ title: "Research"
 description-meta: "Peer-reviewed publications, working papers, and policy reports by Juergen Amann"
 title-block-banner: false
 page-navigation: true
+# Addresses from earlier versions of the site, kept as redirects so links
+# from CVs, emails and search results still land here.
+aliases:
+  - /resources/research/
+  - /publication/
+  - /publication/accelerated-globalization/
+  - /publication/achieving-sustainable-development/
+  - /publication/growth-austerity/
+  - /publication/ict-hardware/
+  - /publication/price-setting-atlantic/
+  - /publication/pro-poor-growth/
+  - /publication/revisiting-reinhart-rogoff/
+  - /publication/sectoral-dynamics/
+  - /publication/switching-it-up/
+  - /working-papers/
+  - /working-papers/energy-chile/
+  - /working-papers/firm-level-energy-price/
+  - /working-papers/granger-causality/
+  - /working-papers/green-etfs/
+  - /working-papers/growth-volatility/
+  - /working-papers/nice/
+  - /working-papers/price-adjustment-euro-area/
+  - /working-papers/real-value-added/
 ---
 
 <div class="filter-bar" role="group" aria-label="Filter by type">
@@ -23,9 +46,21 @@ Peer-reviewed journal articles and book chapters.
 ::: {.pub-entry}
 [Academic]{.tag-pill .tag-academic}
 
+[**Expanding Real Value-Added Data for Manufacturing: A New Approach to Measuring Sub-Sectoral Manufacturing Development**]{.pub-title}
+
+[Haraguchi, N. & Amann, J. · *World Development* · In press · 2026]{.pub-meta}
+
+[A new single-deflation method expands real value-added coverage in UNIDO's INDSTAT database, especially for lower-income economies, enabling far more detailed measurement of manufacturing performance.]{.pub-summary}
+
+[[{{< fa newspaper >}} Paper ↗](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4357399)]{.pub-links}
+:::
+
+::: {.pub-entry}
+[Academic]{.tag-pill .tag-academic}
+
 [**Assessing the Socio-Economic Impact of the Circular Economy through Input-Output Modelling: Evidence from Developing Countries**]{.pub-title}
 
-[Albaladejo, M., Amann, J., Cantore, N., Flammini, A., Marin, G. & Mazzanti, M. · *Ecological Economics* · Forthcoming · 2026]{.pub-meta}
+[Albaladejo, M., Amann, J., Cantore, N., Flammini, A., Marin, G. & Mazzanti, M. · *Ecological Economics* · In press · 2026]{.pub-meta}
 
 [Introduces NICE (National Impacts of Circular Economy), an Eora input-output based method for assessing how circular-economy interventions affect economic and social indicators in developing countries.]{.pub-summary}
 
@@ -183,7 +218,7 @@ Papers circulated as working or occasional papers.
 
 [**Energy Prices and Competitiveness in the Manufacturing Sector**]{.pub-title}
 
-[Amann, J. & Cantore, N. · Working Paper · 2025]{.pub-meta}
+[Amann, J. & Cantore, N. · MPRA Paper No. 127199 · 2025]{.pub-meta}
 
 [Extends earlier firm-level evidence on energy prices and competitiveness to a broader cross-country manufacturing setting.]{.pub-summary}
 
@@ -214,18 +249,6 @@ Papers circulated as working or occasional papers.
 [[{{< fa newspaper >}} Paper ↗](https://openknowledge.worldbank.org/entities/publication/f593de6e-fe11-4f2e-898e-044864c945c8)]{.pub-links}
 :::
 
-::: {.pub-entry}
-[Working paper]{.tag-pill .tag-working-paper}
-
-[**Expanded Real Value-Added Data for Manufacturing: A New Approach to Measuring Sub-Sectoral Manufacturing Development**]{.pub-title}
-
-[Haraguchi, N. & Amann, J. · UNIDO Inclusive and Sustainable Industrial Development Working Paper Series, No. 2 · 2023]{.pub-meta}
-
-[A new single-deflation method expands real value-added coverage in UNIDO's INDSTAT database, especially for lower-income economies — enabling far more detailed measurement of manufacturing performance.]{.pub-summary}
-
-[[{{< fa newspaper >}} Paper ↗](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4357399) [{{< fa file-lines >}} DOI ↗](https://doi.org/10.2139/ssrn.4357399)]{.pub-links}
-:::
-
 :::
 
 ::: {.research-section data-tag="policy"}
@@ -233,6 +256,18 @@ Papers circulated as working or occasional papers.
 ## Policy {#policy}
 
 Institutional publications written directly for policymakers and practitioners, rather than aimed at a journal.
+
+::: {.pub-entry}
+[Policy]{.tag-pill .tag-policy}
+
+[**Measuring and Understanding Global Value Chains and Foreign Direct Investment in Regions**]{.pub-title}
+
+[OECD Regional Development Studies · 2026]{.pub-meta}
+
+[Introduces the experimental Multinational Enterprise Regional Investments (MNERI) database of foreign investment in OECD regions (2012–22) and subnational Trade in Value Added indicators for 210 European regions, linking where regions sit in global value chains to the kinds of foreign investment they attract.]{.pub-summary}
+
+[[{{< fa newspaper >}} Report ↗](https://www.oecd.org/en/publications/measuring-and-understanding-global-value-chains-and-foreign-direct-investment-in-regions_08a62198-en.html) [{{< fa file-lines >}} DOI ↗](https://doi.org/10.1787/08a62198-en)]{.pub-links}
+:::
 
 ::: {.pub-entry}
 [Policy]{.tag-pill .tag-policy}
@@ -293,11 +328,13 @@ Work under way or about to be released.
 ::: {.pub-entry}
 [Work in progress]{.tag-pill .tag-wip}
 
-[**Measuring and Understanding Global Value Chains and Foreign Direct Investment in Regions**]{.pub-title}
+[**Helping SMEs Scale Up**]{.pub-title}
 
-[OECD report]{.pub-meta}
+[OECD project]{.pub-meta}
 
-[A forthcoming OECD report on how regions take part in global value chains and attract foreign direct investment.]{.pub-summary}
+[Builds on the 2025 OECD report *Unleashing SME Potential to Scale Up*: extends country coverage, produces the first robust set of post-COVID indicators on scalers, and broadens the analysis to high-growth scalers and to scalers that grow into mid-caps, both now covered by the OECDscaleup package.]{.pub-summary}
+
+[[{{< fa newspaper >}} Project page ↗](https://www.oecd.org/en/about/programmes/helping-smes-scale-up.html) [{{< fa newspaper >}} Unleashing SME Potential to Scale Up ↗](https://www.oecd.org/en/publications/unleashing-sme-potential-to-scale-up_ea948a58-en.html) [{{< fa brands r-project >}} OECDscaleup package ↗](https://amannj.github.io/OECDscaleup/index.html)]{.pub-links}
 :::
 
 ::: {.pub-entry}
@@ -319,6 +356,20 @@ Work under way or about to be released.
 
 [Proposes a new bootstrap-based test for regime-dependent Granger causality in cross-sectionally dependent panels, with Monte Carlo evidence that it outperforms conventional approaches.]{.pub-summary}
 :::
+
+:::
+
+::: {.research-section data-tag="talks"}
+
+## Selected Presentations {#presentations}
+
+Recent conference and workshop presentations.
+
+- International Economic Association (IEA) World Congress, Belgrade, 2026
+- International Association for Official Statistics (IAOS) Conference, Vilnius, 2026
+- Economic Statistics Centre of Excellence (ESCoE) Conference, London, 2025 and 2026
+- EDSS, Banque de France, 2025 and 2026
+- European Economic Association (EEA) Congress, Bordeaux, 2025
 
 :::
 

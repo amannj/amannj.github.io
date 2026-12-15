@@ -1,6 +1,7 @@
 ---
 title: "The Effects of Energy Prices on Firm Competitiveness in Chile"
 date: 2021-04-08
+aliases: ["/post/energy-chile/"]
 categories: [Working paper]
 description: "Switching Chilean firms to more sustainable production is critical to realising the country's ambition of carbon neutrality by 2050."
 ---

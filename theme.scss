@@ -100,6 +100,27 @@ div.quarto-about-trestles .about-entity {
   margin-right: 0.4rem;
   color: $navy;
 }
+// Interests / Education: hanging indent, so a label that wraps lines up
+// with its first line's text rather than sliding under the icon (icon
+// width + gap + the space after it = 1.75rem).
+#hero-heading .columns ul li {
+  padding-left: 1.75rem;
+  text-indent: -1.75rem;
+}
+// On phones the two side-by-side 45% columns leave ~150px each, so labels
+// wrap three or four times: stack them instead, and drop the empty spacer
+// column that only exists to make the desktop gap.
+@media (max-width: 767.98px) {
+  #hero-heading div.columns {
+    flex-direction: column;
+  }
+  #hero-heading div.column {
+    width: 100% !important;
+  }
+  #hero-heading div.column:not(:has(*)) {
+    display: none;
+  }
+}
 // Short context line under each "Current OECD work" item, indented by the
 // icon's width + gap + the space after it, so it lines up with the item text.
 #hero-heading ul li .ws-desc,
@@ -232,7 +253,7 @@ $tag-colors: (
 // Link-type icons (Research page, News link rows): a small icon prefix
 // signals what kind of destination a link is — internal Research entry,
 // original external write-up, or DOI — without needing to read the label.
-.pub-links a .fa-solid, .news-links a .fa-solid, .pkg-links a .fa-solid, .pkg-links a .fa-brands {
+.pub-links a .fa-solid, .pub-links a .fa-brands, .news-links a .fa-solid, .pkg-links a .fa-solid, .pkg-links a .fa-brands {
   margin-right: 0.25rem;
   font-size: 0.9em;
   opacity: 0.7;

@@ -1,0 +1,14 @@
+---
+title: "Measuring and Understanding Global Value Chains and Foreign Direct Investment in Regions"
+date: 2026-12-15
+categories: [Policy]
+description: "A new OECD report, which I led, introduces new data on foreign investment in OECD regions and on how European regions take part in global value chains."
+---
+
+New OECD report in the OECD Regional Development Studies series, which I led, published as part of the OECD project [Integration of Regions in Global Value Chains](https://www.oecd.org/en/about/projects/integration-of-regions-in-global-value-chains.html):
+
+The report introduces the experimental Multinational Enterprise Regional Investments (MNERI) database, covering greenfield investment and cross-border mergers and acquisitions in OECD regions over 2012–22, and builds subnational Trade in Value Added (TiVA) indicators for 210 European regions from the European Commission's FIGARO-REG tables.
+
+Foreign investment is concentrated in a small number of regions and tends to follow where regions sit in global value chains: regions integrated upstream attract more investment in headquarters, research and development, and design, while those integrated downstream attract more in production.
+
+[[{{< fa newspaper >}} Report ↗](https://www.oecd.org/en/publications/measuring-and-understanding-global-value-chains-and-foreign-direct-investment-in-regions_08a62198-en.html) · [{{< fa file-lines >}} DOI ↗](https://doi.org/10.1787/08a62198-en) · [{{< fa newspaper >}} Earlier post on the UK regional papers ↗](/news/2026-10-uk-regions-global-economy.qmd) · [{{< fa book >}} Read more on Research ↗](/research.qmd#policy)]{.news-links}

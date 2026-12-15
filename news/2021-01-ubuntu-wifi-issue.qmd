@@ -1,6 +1,7 @@
 ---
 title: "How to Fix 'No WiFi Adapter' Issue in Ubuntu 20.04"
 date: 2021-01-10
+aliases: ["/post/ubuntu-wifi-issue/"]
 categories: [Blog]
 description: "In case you are using a (now) outdated version of Ubuntu and run into some weird WiFi issue."
 ---

@@ -3,6 +3,8 @@ title: "Code & Packages"
 description-meta: "R packages and tools by Juergen Amann"
 title-block-banner: false
 page-navigation: true
+# Old package-page addresses from an earlier version of the site, kept as redirects.
+aliases: ["/resources/comtradeRggregator/", "/resources/PSBTGC/"]
 ---
 
 Open-source packages and tools built for my own research and for work at the OECD.
@@ -38,6 +40,22 @@ Constructs OECD indicators for scale-ups and high-growth firms.
 Downloads and reclassifies large volumes of UN Comtrade trade data.
 
 [[{{< fa brands github >}} GitHub ↗](https://github.com/amannj/comtradeRggregator)]{.pkg-links}
+:::
+
+::: {.pkg-card}
+### comtradr
+[Code]{.tag-pill .tag-code} · [{{< fa brands r-project >}} R]{.pkg-lang}
+
+rOpenSci package for retrieving data from the UN Comtrade database API. Contributor.
+
+[[{{< fa brands github >}} GitHub ↗](https://github.com/ropensci/comtradr) [{{< fa book >}} Vignettes ↗](https://docs.ropensci.org/comtradr/index.html)]{.pkg-links}
+:::
+
+::: {.pkg-card}
+### PSBTGC
+[Code]{.tag-pill .tag-code} · [{{< fa brands r-project >}} R]{.pkg-lang}
+
+Panel Granger causality tests with structural breaks and threshold effects. Private repository (contact me for access).
 :::
 
 ::: {.pkg-card}

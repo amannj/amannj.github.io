@@ -1,6 +1,7 @@
 ---
 title: "How to Use a Windows Bat File to Schedule, Git Add, Commit and Push to GitHub"
 date: 2020-12-16
+aliases: ["/post/automatise-workflow/"]
 categories: [Blog]
 description: "Making your life easier by automatising your workflow."
 ---

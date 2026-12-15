@@ -1,6 +1,7 @@
 ---
 title: "Price Selection on the Two Sides of the Atlantic"
 date: 2023-11-01
+aliases: ["/post/price-setting-atlantic/"]
 categories: [Academic]
 description: "The effectiveness of monetary policy depends crucially on the degree of price flexibility."
 ---

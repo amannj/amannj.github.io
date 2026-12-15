@@ -1,6 +1,7 @@
 ---
 title: "Manufacturing Firms Shouldn't Fear the True Cost of Fuel — Here's Why"
 date: 2021-04-08
+aliases: ["/post/true-cost-fuel/"]
 categories: [Academic]
 description: "Analysing the effect of energy price increases on firm-level productivity in Oman."
 ---
