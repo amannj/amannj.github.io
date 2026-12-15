@@ -107,6 +107,12 @@ div.quarto-about-trestles .about-entity {
   padding-left: 1.75rem;
   text-indent: -1.75rem;
 }
+// text-indent is inherited, and the icons are inline-block, so without this
+// each icon would shift its own glyph a further 1.75rem left (onto the
+// sidebar divider on desktop, off-screen on phones).
+#hero-heading .columns ul li > * {
+  text-indent: 0;
+}
 // On phones the two side-by-side 45% columns leave ~150px each, so labels
 // wrap three or four times: stack them instead, and drop the empty spacer
 // column that only exists to make the desktop gap.
