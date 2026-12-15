@@ -13,9 +13,50 @@
 <url>https://amannj.github.io/files/images/avatar.jpg</url>
 <title>Juergen Amann</title>
 <link>https://amannj.github.io/news.html</link>
+<height>144</height>
+<width>144</width>
 </image>
-<generator>quarto-1.10.19</generator>
-<lastBuildDate>Thu, 08 Oct 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Measuring and Understanding Global Value Chains and Foreign Direct Investment in Regions</title>
+  <link>https://amannj.github.io/news/2026-12-gvc-fdi-regions-report.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>New OECD report in the OECD Regional Development Studies series, which I led, published as part of the OECD project <a href="https://www.oecd.org/en/about/projects/integration-of-regions-in-global-value-chains.html">Integration of Regions in Global Value Chains</a>:</p>
+<p>The report introduces the experimental Multinational Enterprise Regional Investments (MNERI) database, covering greenfield investment and cross-border mergers and acquisitions in OECD regions over 2012–22, and builds subnational Trade in Value Added (TiVA) indicators for 210 European regions from the European Commission’s FIGARO-REG tables.</p>
+<p>Foreign investment is concentrated in a small number of regions and tends to follow where regions sit in global value chains: regions integrated upstream attract more investment in headquarters, research and development, and design, while those integrated downstream attract more in production.</p>
+<p><span class="news-links"><a href="https://www.oecd.org/en/publications/measuring-and-understanding-global-value-chains-and-foreign-direct-investment-in-regions_08a62198-en.html"><i class="fa-solid fa-newspaper" aria-label="newspaper"></i> Report ↗</a> · <a href="https://doi.org/10.1787/08a62198-en"><i class="fa-solid fa-file-lines" aria-label="file-lines"></i> DOI ↗</a> · <a href="../news/2026-10-uk-regions-global-economy.html"><i class="fa-solid fa-newspaper" aria-label="newspaper"></i> Earlier post on the UK regional papers ↗</a> · <a href="../research.html#policy"><i class="fa-solid fa-book" aria-label="book"></i> Read more on Research ↗</a></span></p>
+
+
+
+ ]]></description>
+  <category>Policy</category>
+  <guid>https://amannj.github.io/news/2026-12-gvc-fdi-regions-report.html</guid>
+  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Accepted in World Development: Expanding Real Value-Added Data for Manufacturing</title>
+  <link>https://amannj.github.io/news/2026-11-real-value-added-world-development.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Accepted in <em>World Development</em> and now in press, with Nobuya Haraguchi:</p>
+<p>“Expanding Real Value-Added Data for Manufacturing: A New Approach to Measuring Sub-Sectoral Manufacturing Development” introduces a new single-deflation method that expands real value-added coverage in UNIDO’s INDSTAT database, especially for lower-income economies, enabling far more detailed measurement of manufacturing performance across sub-sectors. The paper was first circulated as a UNIDO working paper.</p>
+<p><span class="news-links"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4357399"><i class="fa-solid fa-newspaper" aria-label="newspaper"></i> Working paper version ↗</a> · <a href="../research.html#academic-publications"><i class="fa-solid fa-book" aria-label="book"></i> Read more on Research ↗</a></span></p>
+
+
+
+ ]]></description>
+  <category>Academic</category>
+  <guid>https://amannj.github.io/news/2026-11-real-value-added-world-development.html</guid>
+  <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>UK Regions in the Global Economy: First Subnational Trade in Value Added Indicators for the UK</title>
   <link>https://amannj.github.io/news/2026-10-uk-regions-global-economy.html</link>
@@ -281,6 +322,55 @@ sudo apt-get install broadcom-sta-source broadcom-sta-dkms broadcom-sta-common</
   <pubDate>Sun, 10 Jan 2021 00:00:00 GMT</pubDate>
 </item>
 <item>
+  <title>How to Use a Windows Bat File to Schedule, Git Add, Commit and Push to GitHub</title>
+  <link>https://amannj.github.io/news/2020-12-automatise-workflow.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Say you want a Windows batch file to automatically run Git to add, commit, and push to GitHub — for example, if the script it runs is a web scraper that you want to run at regular intervals, pushing the data it collects to GitHub automatically.</p>
+<p>This assumes a working Git installation, a local project already linked to your GitHub account, and that you’ve followed <a href="../news/2020-12-windows-scheduler.html">this post</a> up to Step 2, so you already have a batch file scheduled to run a Python script.</p>
+<section id="adding-git-commands-to-your-batch-file" class="level3">
+<h3 class="anchored" data-anchor-id="adding-git-commands-to-your-batch-file">Adding Git commands to your batch file</h3>
+<p>Change the batch file from this:</p>
+<pre><code>"&lt;Path to python.exe&gt;" "&lt;Path to my.py&gt;"</code></pre>
+<p>to this:</p>
+<pre><code>"&lt;Path to python.exe&gt;" "&lt;Path to my.py&gt;"
+
+git add .
+git commit -m 'scheduled commit'
+git push</code></pre>
+<p>This won’t work if there are no changes to commit, so a more robust version is:</p>
+<pre><code>"&lt;Path to python.exe&gt;" "&lt;Path to my.py&gt;"
+
+git add --all
+git diff-index --quiet HEAD || git commit -m "scheduled commit"
+git push</code></pre>
+<p>Here, <code>git add --all</code> stages the entire working tree, and the following line commits only if Git detects a change (<code>git diff-index --quiet HEAD</code> exits non-zero when there’s a difference against HEAD).</p>
+<p>If Git isn’t on your <code>PATH</code>, replace <code>git</code> with the full path, e.g.&nbsp;<code>"C:\Program Files\Git\bin\git.exe"</code>.</p>
+</section>
+<section id="a-more-complete-example" class="level3">
+<h3 class="anchored" data-anchor-id="a-more-complete-example">A more complete example</h3>
+<p>Putting it together, with a <code>timeout</code> to give the file system a moment before committing:</p>
+<pre><code>"C:\Users\&lt;Your Name&gt;\AppData\Local\Programs\Python\Python38\python.exe" "C:\Users\&lt;Your Name&gt;\Desktop\my.py"
+
+timeout /t 5
+
+"C:\Program Files\Git\bin\git.exe" add --all
+"C:\Program Files\Git\bin\git.exe" diff-index --quiet HEAD || git commit -m "scheduled commit"
+"C:\Program Files\Git\bin\git.exe" push</code></pre>
+<p>Now the scheduled task from <a href="../news/2020-12-windows-scheduler.html">the Windows Scheduler post</a> will also keep a Git repository in sync automatically.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>Blog</category>
+  <guid>https://amannj.github.io/news/2020-12-automatise-workflow.html</guid>
+  <pubDate>Wed, 16 Dec 2020 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>How to Schedule Python Scripts to Automate Tasks Using Windows Scheduler on Windows 10 &amp; 11</title>
   <link>https://amannj.github.io/news/2020-12-windows-scheduler.html</link>
   <description><![CDATA[ 
@@ -366,55 +456,6 @@ pause</code></pre>
  ]]></description>
   <category>Blog</category>
   <guid>https://amannj.github.io/news/2020-12-windows-scheduler.html</guid>
-  <pubDate>Wed, 16 Dec 2020 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>How to Use a Windows Bat File to Schedule, Git Add, Commit and Push to GitHub</title>
-  <link>https://amannj.github.io/news/2020-12-automatise-workflow.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>Say you want a Windows batch file to automatically run Git to add, commit, and push to GitHub — for example, if the script it runs is a web scraper that you want to run at regular intervals, pushing the data it collects to GitHub automatically.</p>
-<p>This assumes a working Git installation, a local project already linked to your GitHub account, and that you’ve followed <a href="../news/2020-12-windows-scheduler.html">this post</a> up to Step 2, so you already have a batch file scheduled to run a Python script.</p>
-<section id="adding-git-commands-to-your-batch-file" class="level3">
-<h3 class="anchored" data-anchor-id="adding-git-commands-to-your-batch-file">Adding Git commands to your batch file</h3>
-<p>Change the batch file from this:</p>
-<pre><code>"&lt;Path to python.exe&gt;" "&lt;Path to my.py&gt;"</code></pre>
-<p>to this:</p>
-<pre><code>"&lt;Path to python.exe&gt;" "&lt;Path to my.py&gt;"
-
-git add .
-git commit -m 'scheduled commit'
-git push</code></pre>
-<p>This won’t work if there are no changes to commit, so a more robust version is:</p>
-<pre><code>"&lt;Path to python.exe&gt;" "&lt;Path to my.py&gt;"
-
-git add --all
-git diff-index --quiet HEAD || git commit -m "scheduled commit"
-git push</code></pre>
-<p>Here, <code>git add --all</code> stages the entire working tree, and the following line commits only if Git detects a change (<code>git diff-index --quiet HEAD</code> exits non-zero when there’s a difference against HEAD).</p>
-<p>If Git isn’t on your <code>PATH</code>, replace <code>git</code> with the full path, e.g.&nbsp;<code>"C:\Program Files\Git\bin\git.exe"</code>.</p>
-</section>
-<section id="a-more-complete-example" class="level3">
-<h3 class="anchored" data-anchor-id="a-more-complete-example">A more complete example</h3>
-<p>Putting it together, with a <code>timeout</code> to give the file system a moment before committing:</p>
-<pre><code>"C:\Users\&lt;Your Name&gt;\AppData\Local\Programs\Python\Python38\python.exe" "C:\Users\&lt;Your Name&gt;\Desktop\my.py"
-
-timeout /t 5
-
-"C:\Program Files\Git\bin\git.exe" add --all
-"C:\Program Files\Git\bin\git.exe" diff-index --quiet HEAD || git commit -m "scheduled commit"
-"C:\Program Files\Git\bin\git.exe" push</code></pre>
-<p>Now the scheduled task from <a href="../news/2020-12-windows-scheduler.html">the Windows Scheduler post</a> will also keep a Git repository in sync automatically.</p>
-
-
-</section>
-
- ]]></description>
-  <category>Blog</category>
-  <guid>https://amannj.github.io/news/2020-12-automatise-workflow.html</guid>
   <pubDate>Wed, 16 Dec 2020 00:00:00 GMT</pubDate>
 </item>
 </channel>

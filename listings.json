@@ -2,6 +2,8 @@
   {
     "listing": "/news.html",
     "items": [
+      "/news/2026-12-gvc-fdi-regions-report.html",
+      "/news/2026-11-real-value-added-world-development.html",
       "/news/2026-10-uk-regions-global-economy.html",
       "/news/2026-09-nice-ecological-economics.html",
       "/news/2026-09-ecoscope-consumer-spending-blog.html",
@@ -16,8 +18,8 @@
       "/news/2021-04-true-cost-fuel.html",
       "/news/2021-04-energy-chile.html",
       "/news/2021-01-ubuntu-wifi-issue.html",
-      "/news/2020-12-windows-scheduler.html",
-      "/news/2020-12-automatise-workflow.html"
+      "/news/2020-12-automatise-workflow.html",
+      "/news/2020-12-windows-scheduler.html"
     ]
   }
 ]
