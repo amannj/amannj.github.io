@@ -37,11 +37,11 @@ aliases:
 <button type="button" class="filter-btn" data-filter="wip">Work in Progress</button>
 </div>
 
-::: {.research-section data-tag="academic"}
+::: {#academic-publications .research-section data-tag="academic"}
 
-## Academic {#academic-publications}
+## Journal Articles {#journal-articles}
 
-Peer-reviewed journal articles and book chapters.
+Peer-reviewed journal articles.
 
 ::: {.pub-entry}
 [Academic]{.tag-pill .tag-academic}
@@ -65,18 +65,6 @@ Peer-reviewed journal articles and book chapters.
 [Introduces NICE (National Impacts of Circular Economy), an Eora input-output based method for assessing how circular-economy interventions affect economic and social indicators in developing countries.]{.pub-summary}
 
 [[{{< fa newspaper >}} Paper ↗](https://downloads.unido.org/ot/29/15/29151440/WP_01_2023.pdf)]{.pub-links}
-:::
-
-::: {.pub-entry}
-[Academic]{.tag-pill .tag-academic}
-
-[**Green Hydrogen Technology: Analysis of the Economic Preconditions in the Future Development of Asia** — book chapter]{.pub-title}
-
-[Amann, J., Cantore, N., Korwatanasakul, U. & Moll de Alba, J. · in *Future of Economy in Asia: Geopolitical Diplomacy, Technological Revolutions and Sustainable Pathways* (Springer Nature) · pp. 251–282 · 2026]{.pub-meta}
-
-[An analysis of the economic preconditions shaping the future development of green hydrogen technology across Asia.]{.pub-summary}
-
-[[{{< fa newspaper >}} Chapter ↗](https://link.springer.com/chapter/10.1007/978-3-031-95500-6_13) [{{< fa file-lines >}} DOI ↗](https://doi.org/10.1007/978-3-031-95500-6_13)]{.pub-links}
 :::
 
 ::: {.pub-entry}
@@ -130,30 +118,6 @@ Peer-reviewed journal articles and book chapters.
 ::: {.pub-entry}
 [Academic]{.tag-pill .tag-academic}
 
-[**Sectoral Dynamics** — book chapter]{.pub-title}
-
-[Haraguchi, N. & Amann, J. · in *New Perspectives on Structural Change* (Oxford University Press) · pp. 240–269 · 2021]{.pub-meta}
-
-[Revisiting Chenery's structural-change tradition with modern data: manufacturing broadly follows the classic U-curve, but high-tech sub-sectors buck the trend and keep expanding employment even at higher income levels.]{.pub-summary}
-
-[[{{< fa newspaper >}} Chapter ↗](https://academic.oup.com/book/39572/chapter-abstract/339465830) [{{< fa file-lines >}} DOI ↗](https://doi.org/10.1093/oso/9780198850113.003.0012)]{.pub-links}
-:::
-
-::: {.pub-entry}
-[Academic]{.tag-pill .tag-academic}
-
-[**The Importance of Manufacturing Development and Structural Change for Pro-Poor Growth** — book chapter]{.pub-title}
-
-[Haraguchi, N. & Amann, J. · in *Designing Integrated Industrial Policies*, Vol. II (Routledge) · pp. 95–131 · 2020]{.pub-meta}
-
-[Disaggregating structural-change patterns within manufacturing to map a path of inclusive industrial development for pro-poor growth, and the role of industrial policy design in getting there.]{.pub-summary}
-
-[[{{< fa newspaper >}} Chapter ↗](https://www.taylorfrancis.com/chapters/edit/10.4324/9781003020233-4/importance-manufacturing-development-structural-change-pro-poor-growth-nobuya-haraguchi-juergen-amann) [{{< fa file-lines >}} DOI ↗](https://doi.org/10.4324/9781003020233-4)]{.pub-links}
-:::
-
-::: {.pub-entry}
-[Academic]{.tag-pill .tag-academic}
-
 [**Revisiting Reinhart and Rogoff after the Crisis: A Time Series Perspective**]{.pub-title}
 
 [Amann, J. & Middleditch, P. · *Cambridge Journal of Economics*, 44(2), pp. 343–370 · 2020]{.pub-meta}
@@ -173,6 +137,50 @@ Peer-reviewed journal articles and book chapters.
 [Granger-causality and cointegration tests robust to structural breaks find no evidence of a causal link between public debt and UK growth around the financial crisis.]{.pub-summary}
 
 [[{{< fa newspaper >}} Article ↗](https://onlinelibrary.wiley.com/doi/abs/10.1111/sjpe.12132) [{{< fa file-lines >}} DOI ↗](https://doi.org/10.1111/sjpe.12132)]{.pub-links}
+:::
+
+:::
+
+::: {.research-section data-tag="academic"}
+
+## Book Chapters {#book-chapters}
+
+Chapters in edited volumes.
+
+::: {.pub-entry}
+[Academic]{.tag-pill .tag-academic}
+
+[**Green Hydrogen Technology: Analysis of the Economic Preconditions in the Future Development of Asia** — book chapter]{.pub-title}
+
+[Amann, J., Cantore, N., Korwatanasakul, U. & Moll de Alba, J. · in *Future of Economy in Asia: Geopolitical Diplomacy, Technological Revolutions and Sustainable Pathways* (Springer Nature) · pp. 251–282 · 2026]{.pub-meta}
+
+[An analysis of the economic preconditions shaping the future development of green hydrogen technology across Asia.]{.pub-summary}
+
+[[{{< fa newspaper >}} Chapter ↗](https://link.springer.com/chapter/10.1007/978-3-031-95500-6_13) [{{< fa file-lines >}} DOI ↗](https://doi.org/10.1007/978-3-031-95500-6_13)]{.pub-links}
+:::
+
+::: {.pub-entry}
+[Academic]{.tag-pill .tag-academic}
+
+[**Sectoral Dynamics** — book chapter]{.pub-title}
+
+[Haraguchi, N. & Amann, J. · in *New Perspectives on Structural Change* (Oxford University Press) · pp. 240–269 · 2021]{.pub-meta}
+
+[Revisiting Chenery's structural-change tradition with modern data: manufacturing broadly follows the classic U-curve, but high-tech sub-sectors buck the trend and keep expanding employment even at higher income levels.]{.pub-summary}
+
+[[{{< fa newspaper >}} Chapter ↗](https://academic.oup.com/book/39572/chapter-abstract/339465830) [{{< fa file-lines >}} DOI ↗](https://doi.org/10.1093/oso/9780198850113.003.0012)]{.pub-links}
+:::
+
+::: {.pub-entry}
+[Academic]{.tag-pill .tag-academic}
+
+[**The Importance of Manufacturing Development and Structural Change for Pro-Poor Growth** — book chapter]{.pub-title}
+
+[Haraguchi, N. & Amann, J. · in *Designing Integrated Industrial Policies*, Vol. II (Routledge) · pp. 95–131 · 2020]{.pub-meta}
+
+[Disaggregating structural-change patterns within manufacturing to map a path of inclusive industrial development for pro-poor growth, and the role of industrial policy design in getting there.]{.pub-summary}
+
+[[{{< fa newspaper >}} Chapter ↗](https://www.taylorfrancis.com/chapters/edit/10.4324/9781003020233-4/importance-manufacturing-development-structural-change-pro-poor-growth-nobuya-haraguchi-juergen-amann) [{{< fa file-lines >}} DOI ↗](https://doi.org/10.4324/9781003020233-4)]{.pub-links}
 :::
 
 :::
@@ -262,6 +270,8 @@ Institutional publications written directly for policymakers and practitioners, 
 
 [**Measuring and Understanding Global Value Chains and Foreign Direct Investment in Regions**]{.pub-title}
 
+[Led report preparation]{.pub-attribution}
+
 [OECD Regional Development Studies · 2026]{.pub-meta}
 
 [Introduces the experimental Multinational Enterprise Regional Investments (MNERI) database of foreign investment in OECD regions (2012–22) and subnational Trade in Value Added indicators for 210 European regions, linking where regions sit in global value chains to the kinds of foreign investment they attract.]{.pub-summary}
@@ -274,6 +284,8 @@ Institutional publications written directly for policymakers and practitioners, 
 
 [**Measuring Global Value Chain Participation in UK Regions: A Technical Background Note**]{.pub-title}
 
+[Co-author]{.pub-attribution}
+
 [OECD Regional Development Papers · 2026]{.pub-meta}
 
 [Builds the first subnational Supply-Use and Input-Output tables for the 12 UK regions — 50 industries, 2017–21, combining official microdata with national and regional statistics — and links them into the OECD's Inter-Country Input-Output framework, enabling the first subnational Trade in Value Added (TiVA) indicators for the UK.]{.pub-summary}
@@ -285,6 +297,8 @@ Institutional publications written directly for policymakers and practitioners, 
 [Policy]{.tag-pill .tag-policy}
 
 [**UK Regions in the Global Economy**]{.pub-title}
+
+[Co-author]{.pub-attribution}
 
 [OECD Regional Development Papers · 2026]{.pub-meta}
 
@@ -356,6 +370,14 @@ Work under way or about to be released.
 
 [Proposes a new bootstrap-based test for regime-dependent Granger causality in cross-sectionally dependent panels, with Monte Carlo evidence that it outperforms conventional approaches.]{.pub-summary}
 :::
+
+:::
+
+::: {.research-section data-tag="service"}
+
+## Service {#service}
+
+Refereeing for: *Oxford Economic Papers*, *Applied Economics*, *Structural Change and Economic Dynamics*, *International Review of Economics and Finance*.
 
 :::
 

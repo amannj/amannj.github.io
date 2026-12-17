@@ -9,4 +9,4 @@ Accepted in *World Development* and now in press, with Nobuya Haraguchi:
 
 "Expanding Real Value-Added Data for Manufacturing: A New Approach to Measuring Sub-Sectoral Manufacturing Development" introduces a new single-deflation method that expands real value-added coverage in UNIDO's INDSTAT database, especially for lower-income economies, enabling far more detailed measurement of manufacturing performance across sub-sectors. The paper was first circulated as a UNIDO working paper.
 
-[[{{< fa newspaper >}} Working paper version ↗](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4357399) · [{{< fa book >}} Read more on Research ↗](/research.qmd#academic-publications)]{.news-links}
+[[{{< fa newspaper >}} Working paper version ↗](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4357399) · [{{< fa book >}} Read more on Research ↗](/research.qmd#journal-articles)]{.news-links}

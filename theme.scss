@@ -234,6 +234,15 @@ $tag-colors: (
   font-size: 1.02rem;
   margin: 0 0 0.3rem;
 }
+// Short role line ("Co-author", "Led report preparation") for OECD
+// publications whose citation doesn't carry Juergen's name.
+.pub-attribution {
+  display: block;
+  font-size: 0.88rem;
+  font-style: italic;
+  color: $muted;
+  margin: 0 0 0.3rem;
+}
 .pub-meta {
   display: block;
   font-family: $font-family-serif;
